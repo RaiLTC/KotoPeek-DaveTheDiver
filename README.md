@@ -1,10 +1,10 @@
-# KotoPeek for Dave the Diver
+# KotoPeek - Dave the Diver
 
 Play Dave the Diver in Japanese and look up words right in the game. Hold a key over a word to see its reading, pitch accent, frequency, meaning and the explanations of your own dictionaries.
 
 - Works with [言ノ果テ](https://github.com/friedrich-de/kotonohate) and other dictionaries for [Yomitan](https://yomitan.wiki/dictionaries/)
 - Colors words by how well you know them, and lets you rate them, with [Jiten](https://jiten.moe) or [JPDB](https://jpdb.io)
-- Reads words and whole lines aloud with [VOICEVOX](https://voicevox.hiroshiba.jp), with a voice for each character if you like
+- Reads words and whole lines aloud with [VOICEVOX](https://voicevox.hiroshiba.jp), with a voice for each character if you like. **This only works while VOICEVOX is installed and open**
 - Looks like the game, with the themes Blue Hole, Jungle and Normal
 - Can hide the game's furigana
 
@@ -17,8 +17,9 @@ You need the Steam version of the game on Windows.
 1. Download [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) for Windows x64 (`BepInEx_win_x64_5…zip`) and extract it into the game's folder, next to `DaveTheDiver.exe`. In Steam: right-click the game → Manage → Browse local files.
 2. Start the game once and close it again.
 3. Download KotoPeek from [Releases](https://github.com/RaiLTC/KotoPeek-DaveTheDiver/releases) and extract it into `BepInEx/plugins`. There is now a folder `BepInEx/plugins/KotoPeek`.
-4. Put the zips of your dictionaries into `BepInEx/plugins/KotoPeek/dictionaries`, without extracting them. The first start with a new dictionary takes a little longer.
+4. Put the zips of your dictionaries into `BepInEx/plugins/KotoPeek/dictionaries`, without extracting them. Any dictionary for Yomitan works. Without one, pick Jiten or JPDB in the settings (F8) instead. The first start with a new dictionary takes a little longer.
 5. Start the game and set its language to Japanese.
+6. To hear words and lines, install [VOICEVOX](https://voicevox.hiroshiba.jp), a free program, and keep it open while you play.
 
 To update, extract the new version over the old one. Your settings and dictionaries stay. To remove KotoPeek, delete its folder.
 
@@ -28,7 +29,7 @@ To update, extract the new version over the old one. Your settings and dictionar
 | --- | --- |
 | Hold Left Alt over a word | Look it up |
 | Click or right-click outside the window, or press Escape | Close it |
-| Hold Left Alt, click and drag over text | Hear it with VOICEVOX, which has to be open |
+| Hold Left Alt, click and drag over text | Hear it, if VOICEVOX is installed and open |
 | Click ♂ / ♀ | Switch between a male and a female voice |
 | Press F8 | Open the settings |
 

@@ -30,6 +30,8 @@ internal sealed class DaveAdapter : UnityAdapter
 
     public override bool HasFurigana => true;
 
+    public override string SupportLink => "https://buymeacoffee.com/railjksd";
+
     public override IReadOnlyDictionary<string, bool> CharacterVoices => _characters.HaveMaleVoice;
 
     public override void Start(KotoPeekMod mod)
