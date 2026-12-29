@@ -14,7 +14,7 @@ All of these are optional, and it works without an account.
 
 You need the Steam version of the game on Windows.
 
-1. Download [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) for Windows x64 (`BepInEx_win_x64_5…zip`) and extract it into the game's folder, next to `DaveTheDiver.exe`. In Steam: right-click the game → Manage → Browse local files.
+1. Download [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) for Windows x64 (`BepInEx_win_x64_5…zip`) and extract it into the game's folder, next to `DaveTheDiver.exe`. In Steam: right-click the game → Manage → Browse local files. The BepInEx 6 pack for IL2CPP on Nexus Mods does not work with the current version of the game.
 2. Start the game once and close it again.
 3. Download KotoPeek from [Releases](https://github.com/RaiLTC/KotoPeek-DaveTheDiver/releases) and extract it into `BepInEx/plugins`. There is now a folder `BepInEx/plugins/KotoPeek`.
 4. Put the zips of your dictionaries into `BepInEx/plugins/KotoPeek/dictionaries`, without extracting them. Any dictionary for Yomitan works. Without one, pick Jiten or JPDB in the settings (F8) instead. The first start with a new dictionary takes a little longer.
@@ -37,7 +37,7 @@ The game stands still while a window is open. The key can be changed in the sett
 
 For word colors and ratings, pick Jiten or JPDB in the settings, copy your API key from their website and press "Paste key".
 
-To use your own word colors, copy a Jiten Reader theme code (`jtr:1…`), the CSS of your Jiten or JPDB reader, or three colors for new, learning and due words (`#6cb6ff #7fe08f #ff7ba8`), then press "Import colours" in the settings.
+To use your own word colors, pick "Custom" under Word colours in the settings, click a field and type a color like #4b8dff. Mature and mastered words keep the game's own color unless you give them one. To remove it again, click the field and press Enter. You can also copy a Jiten Reader theme code (`jtr:1…`), the CSS of your Jiten or JPDB reader, or three colors for new, learning and due words (`#6cb6ff #7fe08f #ff7ba8`), and press "Import colours" there.
 
 ## Good to know
 

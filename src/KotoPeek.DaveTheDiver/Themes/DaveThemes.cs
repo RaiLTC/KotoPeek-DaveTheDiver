@@ -55,7 +55,7 @@ internal static class DaveThemes
         var wordColors = new[]
         {
             new WordColors("Classic", "#6cb6ff", "#7fe08f", "#ff7ba8"),
-            new WordColors("Reef", "#35dcff", "#ffd92e", "#ff8468"),
+            new WordColors("Reef", "#35dcff", "#c3a0ff", "#ff8468"),
             new WordColors("Deep sea", "#a9b4ff", "#4fe6b4", "#ffa63d")
         };
         return new ThemeChoice(BlueHoleName, light, dark, wordColors, DefaultWordColors: 2);
@@ -101,7 +101,7 @@ internal static class DaveThemes
         var wordColors = new[]
         {
             new WordColors("Classic", "#8cc8ff", "#8ff09c", "#ffa3c3"),
-            new WordColors("Fruit", "#74e6ff", "#ffe14a", "#ffb08e"),
+            new WordColors("Fruit", "#74e6ff", "#d2adff", "#ffb08e"),
             new WordColors("Flowers", "#d3caff", "#bdf56b", "#ffaedd")
         };
         return new ThemeChoice(JungleName, light, dark, wordColors);
