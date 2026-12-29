@@ -1,0 +1,47 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+[*.{csproj,props,targets,json,yml}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
+[*.cs]
+max_line_length = 140
+dotnet_sort_system_directives_first = true
+csharp_style_namespace_declarations = file_scoped:warning
+csharp_using_directive_placement = outside_namespace:warning
+dotnet_style_require_accessibility_modifiers = always:warning
+dotnet_style_readonly_field = true:warning
+csharp_prefer_braces = when_multiline:suggestion
+dotnet_diagnostic.IDE0005.severity = warning
+dotnet_diagnostic.IDE0055.severity = warning
+dotnet_diagnostic.IDE0161.severity = warning
+
+# Constants and static readonly fields are PascalCase, other private fields are _camelCase
+dotnet_naming_rule.constants.symbols = constants
+dotnet_naming_rule.constants.style = pascal
+dotnet_naming_rule.constants.severity = warning
+dotnet_naming_symbols.constants.applicable_kinds = field
+dotnet_naming_symbols.constants.required_modifiers = const
+dotnet_naming_rule.statics.symbols = statics
+dotnet_naming_rule.statics.style = pascal
+dotnet_naming_rule.statics.severity = warning
+dotnet_naming_symbols.statics.applicable_kinds = field
+dotnet_naming_symbols.statics.required_modifiers = static, readonly
+dotnet_naming_rule.privates.symbols = privates
+dotnet_naming_rule.privates.style = underscore
+dotnet_naming_rule.privates.severity = warning
+dotnet_naming_symbols.privates.applicable_kinds = field
+dotnet_naming_symbols.privates.applicable_accessibilities = private
+dotnet_naming_style.pascal.capitalization = pascal_case
+dotnet_naming_style.underscore.capitalization = camel_case
+dotnet_naming_style.underscore.required_prefix = _

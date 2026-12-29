@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Description>KotoPeek for Dave the Diver, a BepInEx plugin.</Description>
+    <GameAssemblies>$(GameFolder)\DaveTheDiver_Data\Managed</GameAssemblies>
+  </PropertyGroup>
+
+  <Import Project="$(KotoPeekFolder)\src\KotoPeek.Unity\KotoPeek.Unity.props" />
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\character-voices.json" LogicalName="character-voices.json" />
+  </ItemGroup>
+
+  <!-- dotnet build -c Release -p:MakeZip=true makes the file for the Releases page. -->
+  <Target Name="MakeZip" AfterTargets="Build" Condition="'$(MakeZip)' == 'true'">
+    <PropertyGroup>
+      <ZipFolder>$(MSBuildProjectDirectory)\$(IntermediateOutputPath)zip\</ZipFolder>
+      <ZipFile>$(MSBuildThisFileDirectory)..\..\release\KotoPeek-DaveTheDiver-$(Version).zip</ZipFile>
+    </PropertyGroup>
+    <ItemGroup>
+      <ZipContent Include="$(OutDir)*.dll" />
+      <ZipContent Include="$(MSBuildThisFileDirectory)..\..\README.md;$(MSBuildThisFileDirectory)..\..\LICENSE;$(MSBuildThisFileDirectory)..\..\NOTICE" />
+      <ZipContent Include="$(KotoPeekFolder)\THIRD-PARTY-LICENSES.md" />
+    </ItemGroup>
+    <RemoveDir Directories="$(ZipFolder)" />
+    <Copy SourceFiles="@(ZipContent)" DestinationFolder="$(ZipFolder)KotoPeek" />
+    <MakeDir Directories="$(MSBuildThisFileDirectory)..\..\release" />
+    <ZipDirectory SourceDirectory="$(ZipFolder)" DestinationFile="$(ZipFile)" Overwrite="true" />
+  </Target>
+</Project>

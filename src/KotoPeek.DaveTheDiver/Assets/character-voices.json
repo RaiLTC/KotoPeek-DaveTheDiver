@@ -1,0 +1,391 @@
+{
+ "note": "IDs are the game's own CharacterType names. Variants such as DaveSmall or JDLC_Dave use the entry of the base name.",
+ "characters": {
+  "Alex": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Awang": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Bancho": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Cobra": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Dave": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Bacon": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Duff": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Doowa": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "FellowAlchemist": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Gumo": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Ichiban": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Jango": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Junak": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Kazhin": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Majima": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "MichaelBang": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Momo": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Mushroomer": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Nawang": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Niamo": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Otto": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Pastro": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Sammy": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Sato": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Suwam": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Tenzhin": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Tsuchi": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Udo": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Vincent": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "WangPang": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Wooten": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Yami": {
+   "voice": "male",
+   "source": "davethediver.net character page"
+  },
+  "Clara": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Daphne": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Ellie": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Linchen": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Lois": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Miama": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Miki": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Mima": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Mxmtoon": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Operator": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Padeuma": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Ramo": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "TravellingMerchant": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Yese": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Yoshie": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Yui": {
+   "voice": "female",
+   "source": "davethediver.net character page"
+  },
+  "Raul": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "CohhCarnage": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "Drae": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "Raptor": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "Mitchell": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "Tohoku": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "James": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "Masayoshi": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "Yusuke": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "Pai": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "JDLC_Yasuto": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "JDLC_MartinTweed": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "JDLC_CharlieBonnet": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "JDLC_Rover": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "JDLC_Rimbo": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "JDLC_Gesang": {
+   "voice": "male",
+   "source": "wording in a staff or villager guide"
+  },
+  "Maki": {
+   "voice": "female",
+   "source": "wording in a staff or villager guide"
+  },
+  "Itsuki": {
+   "voice": "female",
+   "source": "wording in a staff or villager guide"
+  },
+  "Davina": {
+   "voice": "female",
+   "source": "wording in a staff or villager guide"
+  },
+  "Yone": {
+   "voice": "female",
+   "source": "wording in a staff or villager guide"
+  },
+  "Kyoko": {
+   "voice": "female",
+   "source": "wording in a staff or villager guide"
+  },
+  "Calorina": {
+   "voice": "female",
+   "source": "wording in a staff or villager guide"
+  },
+  "JDLC_Lipah": {
+   "voice": "female",
+   "source": "wording in a staff or villager guide"
+  },
+  "JDLC_Chandra": {
+   "voice": "female",
+   "source": "wording in a staff or villager guide"
+  },
+  "JDLC_Herbalist": {
+   "voice": "female",
+   "source": "wording in a staff or villager guide"
+  },
+  "MakiFather": {
+   "voice": "male",
+   "source": "the role in the game ID"
+  },
+  "JDLC_BroSisDad": {
+   "voice": "male",
+   "source": "the role in the game ID"
+  },
+  "JDLC_YoungMan": {
+   "voice": "male",
+   "source": "the role in the game ID"
+  },
+  "JDLC_KidBrother": {
+   "voice": "male",
+   "source": "the role in the game ID"
+  },
+  "JDLC_GamblerGuy01": {
+   "voice": "male",
+   "source": "the role in the game ID"
+  },
+  "JDLC_GamblerGuy02": {
+   "voice": "male",
+   "source": "the role in the game ID"
+  },
+  "JDLC_GamblerGuy03": {
+   "voice": "male",
+   "source": "the role in the game ID"
+  },
+  "JDLC_PoetryGirl": {
+   "voice": "female",
+   "source": "the role in the game ID"
+  },
+  "JDLC_FlowerGrandma": {
+   "voice": "female",
+   "source": "the role in the game ID"
+  },
+  "JDLC_BroSisMom": {
+   "voice": "female",
+   "source": "the role in the game ID"
+  },
+  "JDLC_YoungManMom": {
+   "voice": "female",
+   "source": "the role in the game ID"
+  },
+  "JDLC_KidSister": {
+   "voice": "female",
+   "source": "the role in the game ID"
+  },
+  "John": {
+   "voice": "male",
+   "source": "search result only, check in the game"
+  },
+  "JDLC_Chief": {
+   "voice": "male",
+   "source": "search result only, check in the game"
+  },
+  "JDLC_Muna": {
+   "voice": "female",
+   "source": "search result only, check in the game"
+  }
+ },
+ "unknown": [
+  "Jose",
+  "Pyotr",
+  "Maro",
+  "Beagi",
+  "Vaccu",
+  "PirateBoss",
+  "Gadon",
+  "Liu",
+  "Billy",
+  "Elnino",
+  "Jandi",
+  "Charlie",
+  "Leahs",
+  "Etsuko",
+  "Chitose",
+  "Hamako",
+  "JDLC_Uzme",
+  "JDLC_Harta",
+  "JDLC_Carpenter",
+  "JDLC_Fisherman",
+  "JDLC_Farmer",
+  "JDLC_VillageDoc",
+  "JDLC_Princessy",
+  "JDLC_Fukuo",
+  "JDLC_Takeru",
+  "JDLC_After_Jaka",
+  "JDLC_Marone",
+  "JDLC_OmNom",
+  "JDLC_Mita",
+  "JDLC_Longbottom",
+  "JDLC_Torang",
+  "JDLC_MahoniChief"
+ ]
+}

@@ -1,0 +1,23 @@
+<Project>
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <Authors>RaiLTC</Authors>
+    <!-- The folders of the one who builds it don't end up in the dll -->
+    <PathMap>$(MSBuildThisFileDirectory)=/$(MSBuildProjectName)/</PathMap>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- 1591: only what isn't clear from its name gets a comment -->
+    <NoWarn>$(NoWarn);1591;1573</NoWarn>
+  </PropertyGroup>
+
+  <!-- Your own folders, such as where the game is. See README.md. -->
+  <Import Project="Local.props" Condition="Exists('Local.props')" />
+
+  <PropertyGroup>
+    <KotoPeekFolder Condition="'$(KotoPeekFolder)' == ''">$(MSBuildThisFileDirectory)KotoPeek</KotoPeekFolder>
+    <GameFolder Condition="'$(GameFolder)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Dave the Diver</GameFolder>
+  </PropertyGroup>
+</Project>

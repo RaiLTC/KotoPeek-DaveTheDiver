@@ -1,0 +1,9 @@
+bin/
+obj/
+release/
+.vs/
+.vscode/
+*.user
+
+# Your own folders
+Local.props
