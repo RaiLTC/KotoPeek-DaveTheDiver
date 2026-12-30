@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace KotoPeek.DaveTheDiver;
 
-[BepInPlugin(Id, "KotoPeek - Dave the Diver", "1.0.0")]
+[BepInPlugin(Id, "KotoPeek - Dave the Diver", "1.0.1")]
 public sealed class Plugin : UnityPlugin
 {
     public const string Id = "rai.kotopeek.davethediver";
